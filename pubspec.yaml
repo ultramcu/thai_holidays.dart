@@ -1,0 +1,17 @@
+name: thai_holidays
+description: >-
+  Pure-Dart Thai public-holiday calendar: fixed and movable Buddhist holidays,
+  in-lieu days, special bridge days, and business-day helpers.
+version: 0.1.0
+repository: https://github.com/ultramcu/thai_holidays.dart
+topics: [thai, holiday, calendar, buddhist, date]
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  thai_lunar: ^0.1.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0
